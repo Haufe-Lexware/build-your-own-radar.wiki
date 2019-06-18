@@ -1,0 +1,1 @@
+The repo has publicly editable wiki ~ norwegianwood https://hackerone.com/norwegianwood
